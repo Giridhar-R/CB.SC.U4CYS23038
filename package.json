@@ -1,0 +1,20 @@
+{
+  "name": "campus-notifications-microservice",
+  "version": "1.0.0",
+  "description": "A campus notification platform for real-time student updates on Placements, Events, and Results",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": ["notifications", "campus", "express", "priority-inbox"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.16.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
